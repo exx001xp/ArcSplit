@@ -1,0 +1,1 @@
+export default function PaymentForm(){ return <div>ArcSplit</div>; }
